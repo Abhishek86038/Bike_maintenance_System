@@ -1,0 +1,87 @@
+# Enterprise Bike Predictive Maintenance System
+# Production Dependencies
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Machine Learning & Data Science
+pandas==2.1.3
+numpy==1.24.3
+scikit-learn==1.3.2
+joblib==1.3.2
+
+# Database & Data Processing  
+SQLAlchemy==2.0.23
+alembic==1.12.1
+psycopg2-binary==2.9.7  # For PostgreSQL support
+
+# Security & Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# HTTP & API
+httpx==0.25.2
+requests==2.31.0
+aiofiles==23.2.1
+
+# Validation & Serialization
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Logging & Monitoring
+python-json-logger==2.0.7
+structlog==23.2.0
+
+# Background Tasks & Scheduling
+celery==5.3.4
+redis==5.0.1
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Development Tools
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Geospatial (for route optimization)
+geopy==2.4.0
+folium==0.15.0
+
+# Time series & Advanced Analytics
+scipy==1.11.4
+statsmodels==0.14.1
+
+# Production Server
+gunicorn==21.2.0
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Data Visualization (for API responses)
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Memory & Performance
+psutil==5.9.6
+memory-profiler==0.61.0
+
+# API Documentation
+python-markdown==3.5.1
+
+# Caching
+redis==5.0.1
+python-redis==0.4.7
+
+# Configuration
+pyyaml==6.0.1
+toml==0.10.2
+
+# Async support
+asyncio==3.4.3
+aioredis==2.0.1
